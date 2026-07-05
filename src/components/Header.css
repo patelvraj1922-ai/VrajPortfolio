@@ -104,8 +104,9 @@
   cursor: pointer;
   flex-direction: column;
   justify-content: space-between;
-  width: 24px;
-  height: 18px;
+  width: 44px;
+  height: 44px;
+  padding: 13px 10px;
   z-index: 110;
 }
 
@@ -188,5 +189,16 @@
   .mobile-drawer {
     display: block;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 0 16px;
+  }
+  
+  .logo {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
   }
 }

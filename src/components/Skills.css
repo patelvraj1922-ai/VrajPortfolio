@@ -119,6 +119,10 @@
 }
 
 @media (max-width: 480px) {
+  .skills-card {
+    padding: 20px;
+  }
+  
   .skill-badge {
     flex: 1 1 100%;
   }
